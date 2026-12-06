@@ -49,6 +49,7 @@ my %me = (
 
 **Studying** &nbsp;
 ![AWS](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-232F3E?style=flat-square)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
 ### Recent posts
 
