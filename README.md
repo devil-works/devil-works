@@ -2,7 +2,7 @@
 
 ## Konnichiwa
 
-**Backend engineer solving business problems with web APIs.**
+**Backend engineer solving business problems by designing, building, and improving web systems — applications and infrastructure.**
 Aiming to move into architecture and SRE.
 
 [![Blog](https://img.shields.io/badge/Blog-devil--code.com-111827?style=flat-square&logo=astro&logoColor=white)](https://devil-code.com/)
@@ -19,7 +19,7 @@ use warnings;
 
 my %me = (
     name       => 'Takahiro Ueda',
-    role       => 'Backend engineer (web APIs)',
+    role       => 'Backend engineer (web systems: apps & infra)',
     in_it      => '6 years',   # updated daily by GitHub Actions
     cooks_with => [qw(Perl Python Java PHP)],
     heading    => [qw(SRE architecture)],
