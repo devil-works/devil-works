@@ -30,15 +30,6 @@ my %me = (
 print "Thanks for stopping by, mate.\n";
 ```
 
-### 🔪 What the kitchen taught me about production
-
-| In the kitchen | In production |
-|---|---|
-| **Mise en place** — everything prepped before service | Runbooks, automation, infrastructure as code |
-| **The dinner rush** — stay calm, call it out, keep plates moving | Incident response and clear communication |
-| **Taste before it leaves the pass** | Tests, monitoring, and checking what users actually get |
-| **Clean as you go** | Small refactors, no broken windows |
-
 ### 🍽 Today's menu
 
 **Mains** &nbsp;
