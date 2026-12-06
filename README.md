@@ -1,9 +1,9 @@
 <div align="center">
 
-## Hello · Konnichiwa
+## Konnichiwa
 
-**From the kitchen to production.**
-8 years behind a restaurant line, now building and running web APIs.
+**Backend engineer solving business problems with web APIs.**
+Aiming to move into architecture and SRE.
 
 [![Blog](https://img.shields.io/badge/Blog-devil--code.com-111827?style=flat-square&logo=astro&logoColor=white)](https://devil-code.com/)
 ![Profile views](https://komarev.com/ghpvc/?username=devil-works&color=e11d48&style=flat-square&label=guests+served)
