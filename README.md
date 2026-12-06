@@ -2,7 +2,7 @@
 
 ## Konnichiwa
 
-I worked in restaurants for 8 years before moving into IT.
+I worked in restaurants for 8 years before moving into IT.<br>
 Backend engineer. I design, build, and improve web apps and infrastructure at work.
 Moving toward architecture and SRE.
 
