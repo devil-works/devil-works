@@ -1,6 +1,6 @@
 <div align="center">
 
-## こんにちは · 안녕하세요 · Hello
+## Hello · こんにちは
 
 **From the kitchen to production.**
 8 years behind a restaurant line, now building and running web APIs.
