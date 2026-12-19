@@ -53,6 +53,12 @@ my %me = (
 ![AWS](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-232F3E?style=flat-square)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
+### Certifications
+
+<a href="https://www.credly.com/badges/6a28b181-a8b9-42cd-915f-009812fcb67b/public_url">
+  <img src="https://images.credly.com/images/b4b619a6-b333-42a2-8d11-8602c231606c/twitter_thumb_201604_blob" alt="LPIC-1 Certification" width="120" />
+</a>
+
 ### Recent posts
 
 <!-- BLOG-POST-LIST:START -->
