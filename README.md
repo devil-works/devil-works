@@ -62,11 +62,11 @@ my %me = (
 ### Recent posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Claudeのコードを1行も見なくなった理由](https://devil-code.com/journal/dev/claude-code-ship/)
 - [AWS SAA の学習を始める前にやったこと](https://devil-code.com/journal/dev/before-aws-saa-study/)
 - [LPIC-1 ネットワークの基礎（主題 109）まとめノート](https://devil-code.com/journal/dev/lpic-networking-fundamentals/)
 - [LPIC-1 必須システムサービス（主題 108）まとめノート](https://devil-code.com/journal/dev/lpic-essential-system-services/)
 - [AIに月2万円課金したら首が痛くなりました](https://devil-code.com/journal/dev/ai-subscription-2026/)
-- [WEBサイトのリニューアル](https://devil-code.com/journal/dev/blog-renewal-2026/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Stats
